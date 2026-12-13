@@ -1,0 +1,90 @@
+/* Estilo para todos os badges de raridade */
+.badge-raridade {
+  /* Largura fixa para alinhar todos verticalmente */
+  width: 90px; 
+  
+  /* Centralização total do texto */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Altura padronizada */
+  height: 24px;
+  
+  /* Estética de botão de RPG */
+  font-weight: 600;
+  font-size: 0.8rem;
+  border-radius: 4px; /* Deixa as pontas levemente arredondadas */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Ajuste específico para Telas Pequenas (Mobile) */
+@media (max-width: 576px) {
+  .badge-raridade {
+    width: 75px;      /* Reduz um pouco no celular para não apertar */
+    font-size: 0.7rem; /* Diminui a letra para caber em 75px */
+    height: 20px;
+  }
+}
+
+.badge-nivel {
+  /* Largura fixa para todos ficarem iguais */
+  width: 85px;
+
+  /* Centralização */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Estética */
+  height: 24px;
+  font-weight: bold;
+  background-color: var(--ion-color-primary); /* Cor padrão */
+  color: var(--ion-color-primary-contrast);
+  border-radius: 4px;
+  
+  /* Margem para não colar na borda direita do item */
+  margin-right: 8px; 
+}
+
+/* Ajuste Mobile */
+@media (max-width: 576px) {
+  .badge-nivel {
+    width: 70px;
+    font-size: 0.75rem;
+  }
+}
+
+.container-img-expedicao {
+  display: flex; 
+  justify-content: center; 
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.img-paisagem {
+  width: 100%;
+  max-width: 600px; /* Largura máxima no PC */
+  
+  /* Define a proporção de paisagem (16:9 é o padrão de cinema/YouTube) */
+  aspect-ratio: 16 / 9; 
+  
+  /* Faz a imagem preencher o quadro sem distorcer */
+  object-fit: cover; 
+  
+  /* Garante que o foco da foto seja o centro */
+  object-position: center; 
+  
+  border-radius: 8px;
+  border: 1px solid var(--ion-border-color); /* Um brilho sutil na borda */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);   /* Sombra para dar profundidade */
+}
+
+/* Ajuste para Mobile */
+@media (max-width: 576px) {
+  .img-paisagem {
+    max-width: 100%; 
+    aspect-ratio: 16 / 8; 
+  }
+}

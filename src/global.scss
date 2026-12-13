@@ -1,0 +1,95 @@
+@import "@ionic/angular/css/core.css";
+
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+:root {
+  // Base do app
+  --ion-background-color:         #29241E;
+  --ion-background-color-rgb:     41, 36, 30;
+  --ion-text-color:               #fafafa;
+  --ion-text-color-rgb:           250, 250, 250; 
+
+  // Primary (Vermelho)
+  --ion-color-primary:            #870901;
+  --ion-color-primary-rgb:        135, 9, 1;
+  --ion-color-primary-shade:      #5a0601;
+  --ion-color-primary-tint:       #a30b01;
+  --ion-color-primary-contrast:   #EAEBE6;
+  --ion-color-primary-contrast-rgb: 234, 235, 230;
+
+  // Secondary (Azul claro)
+  --ion-color-secondary:          #B7D8CD;
+  --ion-color-secondary-rgb:      183, 216, 205;
+  --ion-color-secondary-shade:    #6faa99;
+  --ion-color-secondary-tint:     #c8e3da;
+  --ion-color-secondary-contrast: #29241E;
+  --ion-color-secondary-contrast-rgb: 41, 36, 30;
+
+  // Warning (Amarelo)
+  --ion-color-warning:            #E2B01D;
+  --ion-color-warning-rgb:        226, 176, 29;
+  --ion-color-warning-shade:      #a07d12;
+  --ion-color-warning-tint:       #f0c535;
+  --ion-color-warning-contrast:   #29241E;
+  --ion-color-warning-contrast-rgb: 41, 36, 30;
+
+  // Light (Branco)
+  --ion-color-light:              #EAEBE6;
+  --ion-color-light-rgb:          234, 235, 230;
+  --ion-color-light-shade:        #b8b9b4;
+  --ion-color-light-tint:         #f2f3ef;
+  --ion-color-light-contrast:     #29241E;
+  --ion-color-light-contrast-rgb: 41, 36, 30;
+
+  // Superfícies
+  --ion-toolbar-background:       #1e1a15;
+  --ion-card-background:          #352f28;
+  --ion-item-background:          #352f28;
+  --ion-border-color:             rgba(183, 216, 205, 0.2);
+}
+
+// Classes obrigatórias para color="primary/secondary/etc" funcionar nos componentes
+.ion-color-primary {
+  --ion-color-base:          var(--ion-color-primary);
+  --ion-color-base-rgb:      var(--ion-color-primary-rgb);
+  --ion-color-contrast:      var(--ion-color-primary-contrast);
+  --ion-color-contrast-rgb:  var(--ion-color-primary-contrast-rgb);
+  --ion-color-shade:         var(--ion-color-primary-shade);
+  --ion-color-tint:          var(--ion-color-primary-tint);
+}
+
+.ion-color-secondary {
+  --ion-color-base:          var(--ion-color-secondary);
+  --ion-color-base-rgb:      var(--ion-color-secondary-rgb);
+  --ion-color-contrast:      var(--ion-color-secondary-contrast);
+  --ion-color-contrast-rgb:  var(--ion-color-secondary-contrast-rgb);
+  --ion-color-shade:         var(--ion-color-secondary-shade);
+  --ion-color-tint:          var(--ion-color-secondary-tint);
+}
+
+.ion-color-warning {
+  --ion-color-base:          var(--ion-color-warning);
+  --ion-color-base-rgb:      var(--ion-color-warning-rgb);
+  --ion-color-contrast:      var(--ion-color-warning-contrast);
+  --ion-color-contrast-rgb:  var(--ion-color-warning-contrast-rgb);
+  --ion-color-shade:         var(--ion-color-warning-shade);
+  --ion-color-tint:          var(--ion-color-warning-tint);
+}
+
+.ion-color-light {
+  --ion-color-base:          var(--ion-color-light);
+  --ion-color-base-rgb:      var(--ion-color-light-rgb);
+  --ion-color-contrast:      var(--ion-color-light-contrast);
+  --ion-color-contrast-rgb:  var(--ion-color-light-contrast-rgb);
+  --ion-color-shade:         var(--ion-color-light-shade);
+  --ion-color-tint:          var(--ion-color-light-tint);
+}
