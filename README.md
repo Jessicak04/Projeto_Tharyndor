@@ -1,4 +1,5 @@
 # ⚔️ Tharyndor
+🌐 **Acesse a plataforma:** [Tharyndor — GitHub Pages](https://jessicak04.github.io/Projeto_Tharyndor/)
 
 **Uma plataforma para consulta de profissões de RPG.**
 
